@@ -1,0 +1,67 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>世界杯冠军预测看台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="世界杯导航">
+        <div class="brand-lockup">
+          <div class="brand-mark">⚽</div>
+          <div>
+            <strong>世界杯看台</strong>
+            <span>冠军预测球迷俱乐部</span>
+          </div>
+        </div>
+        <nav class="nav-groups">
+          <p>总览</p>
+          <button class="nav-item active" data-view="home">首页</button>
+          <button class="nav-item" data-view="report">球队热闻</button>
+          <p>赛事</p>
+          <button class="nav-item" data-view="road">冠军之路</button>
+          <button class="nav-item" data-view="knockout">淘汰赛</button>
+          <button class="nav-item" data-view="groups">小组赛</button>
+          <p>预测</p>
+          <button class="nav-item" data-view="matches">助威海报</button>
+          <button class="nav-item" data-view="insights">冠军争议榜</button>
+          <p>系统</p>
+          <button class="nav-item" data-view="data">球迷广场</button>
+        </nav>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <strong>世界杯冠军预测看台</strong>
+          <div class="top-pills">
+            <span>10,000 次模拟</span>
+            <span>赛况样本</span>
+            <span id="fresh-pill">数据就绪</span>
+          </div>
+        </header>
+
+        <section id="view-home" class="view active"></section>
+        <section id="view-report" class="view"></section>
+        <section id="view-road" class="view"></section>
+        <section id="view-knockout" class="view"></section>
+        <section id="view-groups" class="view"></section>
+        <section id="view-matches" class="view"></section>
+        <section id="view-insights" class="view"></section>
+        <section id="view-data" class="view"></section>
+      </main>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
+
+
